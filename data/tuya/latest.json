@@ -26,10 +26,10 @@
       "value": 0.0
     },
     "cur_voltage": {
-      "raw": 2328,
+      "raw": 2334,
       "scale": 1,
       "unit": "V",
-      "value": 232.8
+      "value": 233.4
     },
     "switch_1": {
       "raw": false,
@@ -60,12 +60,12 @@
         "product_name": "Boiler Smart Switch ",
         "sub": false,
         "time_zone": "+02:00",
-        "update_time": 1793172163,
+        "update_time": 1796016136,
         "uuid": "20415515a4e57cabb4b8"
       },
       "success": true,
-      "t": 1795984197742,
-      "tid": "a4ad9652ec3311f1aa245a21776d7e70"
+      "t": 1796026833364,
+      "tid": "e9802bd1ec9611f1ba25de696c794267"
     },
     "specification": {
       "result": {
@@ -126,8 +126,8 @@
         ]
       },
       "success": true,
-      "t": 1795984198182,
-      "tid": "a503b914ec3311f1b82ece3b54eff6e3"
+      "t": 1796026833785,
+      "tid": "e9d290f3ec9611f19de3ee3a44764268"
     },
     "status": {
       "result": [
@@ -153,13 +153,13 @@
         },
         {
           "code": "cur_voltage",
-          "value": 2328
+          "value": 2334
         }
       ],
       "success": true,
-      "t": 1795984197974,
-      "tid": "a4e0b500ec3311f1b95dde696c794267"
+      "t": 1796026833581,
+      "tid": "e9b0f680ec9611f1ba25de696c794267"
     }
   },
-  "synced_at": "2026-11-29T22:29:56.931223+02:00"
+  "synced_at": "2026-11-30T10:20:32.533270+02:00"
 }

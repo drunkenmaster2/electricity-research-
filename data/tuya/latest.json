@@ -2,10 +2,10 @@
   "device_id": "20415515a4e57cabb4b8",
   "normalized_status": {
     "add_ele": {
-      "raw": 61,
+      "raw": 52,
       "scale": 3,
       "unit": "",
-      "value": 0.061
+      "value": 0.052
     },
     "countdown_1": {
       "raw": 0,
@@ -26,10 +26,10 @@
       "value": 0.0
     },
     "cur_voltage": {
-      "raw": 2321,
+      "raw": 2334,
       "scale": 1,
       "unit": "V",
-      "value": 232.1
+      "value": 233.4
     },
     "switch_1": {
       "raw": false,
@@ -64,8 +64,8 @@
         "uuid": "20415515a4e57cabb4b8"
       },
       "success": true,
-      "t": 1796090413554,
-      "tid": "f240d9e0ed2a11f1bb12de696c794267"
+      "t": 1796178351649,
+      "tid": "b1753e9fedf711f186e2a232dff6ea1f"
     },
     "specification": {
       "result": {
@@ -126,8 +126,8 @@
         ]
       },
       "success": true,
-      "t": 1796090414410,
-      "tid": "f2b959a7ed2a11f19ee1ee3a44764268"
+      "t": 1796178352048,
+      "tid": "b1c1839eedf711f1a022ee3a44764268"
     },
     "status": {
       "result": [
@@ -141,7 +141,7 @@
         },
         {
           "code": "add_ele",
-          "value": 61
+          "value": 52
         },
         {
           "code": "cur_current",
@@ -153,13 +153,13 @@
         },
         {
           "code": "cur_voltage",
-          "value": 2321
+          "value": 2334
         }
       ],
       "success": true,
-      "t": 1796090414084,
-      "tid": "f267a3ceed2a11f19ee1ee3a44764268"
+      "t": 1796178351862,
+      "tid": "b1a0e25dedf711f186e2a232dff6ea1f"
     }
   },
-  "synced_at": "2026-12-01T04:00:12.662665+02:00"
+  "synced_at": "2026-12-02T04:25:50.867249+02:00"
 }

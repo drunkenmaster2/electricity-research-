@@ -2,10 +2,10 @@
   "device_id": "20415515a4e57cabb4b8",
   "normalized_status": {
     "add_ele": {
-      "raw": 65,
+      "raw": 17,
       "scale": 3,
       "unit": "",
-      "value": 0.065
+      "value": 0.017
     },
     "countdown_1": {
       "raw": 0,
@@ -64,8 +64,8 @@
         "uuid": "20415515a4e57cabb4b8"
       },
       "success": true,
-      "t": 1796370930310,
-      "tid": "134041abefb811f1be2bce3b54eff6e3"
+      "t": 1796417367887,
+      "tid": "3231e330f02411f1bf2ace3b54eff6e3"
     },
     "specification": {
       "result": {
@@ -126,8 +126,8 @@
         ]
       },
       "success": true,
-      "t": 1796370930650,
-      "tid": "138a7371efb811f1a29bee3a44764268"
+      "t": 1796417368233,
+      "tid": "327c121df02411f1bf2ace3b54eff6e3"
     },
     "status": {
       "result": [
@@ -141,7 +141,7 @@
         },
         {
           "code": "add_ele",
-          "value": 65
+          "value": 17
         },
         {
           "code": "cur_current",
@@ -157,9 +157,9 @@
         }
       ],
       "success": true,
-      "t": 1796370930510,
-      "tid": "136c6a70efb811f18995a232dff6ea1f"
+      "t": 1796417368073,
+      "tid": "325fa109f02411f1bffcde696c794267"
     }
   },
-  "synced_at": "2026-12-04T09:55:29.721295+02:00"
+  "synced_at": "2026-12-04T22:49:27.206398+02:00"
 }

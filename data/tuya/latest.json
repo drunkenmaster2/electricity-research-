@@ -1,165 +1,28 @@
 {
   "device_id": "20415515a4e57cabb4b8",
-  "normalized_status": {
-    "add_ele": {
-      "raw": 17,
-      "scale": 3,
-      "unit": "",
-      "value": 0.017
-    },
-    "countdown_1": {
-      "raw": 0,
-      "scale": 0,
-      "unit": "s",
-      "value": 0
-    },
-    "cur_current": {
-      "raw": 0,
-      "scale": 0,
-      "unit": "mA",
-      "value": 0
-    },
-    "cur_power": {
-      "raw": 0,
-      "scale": 1,
-      "unit": "W",
-      "value": 0.0
-    },
-    "cur_voltage": {
-      "raw": 2334,
-      "scale": 1,
-      "unit": "V",
-      "value": 233.4
-    },
-    "switch_1": {
-      "raw": false,
-      "scale": 0,
-      "unit": null,
-      "value": false
-    }
-  },
+  "normalized_status": {},
   "raw": {
     "device": {
-      "result": {
-        "active_time": 1775895235,
-        "category": "cz",
-        "category_name": "Socket",
-        "create_time": 1773141125,
-        "gateway_id": "",
-        "icon": "smart/icon/bay1611385608714reC8/e8b05305574db8ceee85004a50479928.jpg",
-        "id": "20415515a4e57cabb4b8",
-        "ip": "79.177.141.213",
-        "lat": "",
-        "local_key": "Z0jcy&Zfyr(Mm7l[",
-        "lon": "",
-        "model": "FK-SW102U-BS",
-        "name": "Boiler Smart Switch ",
-        "online": true,
-        "owner_id": "279094361",
-        "product_id": "cjbhkic2wnfb2kzp",
-        "product_name": "Boiler Smart Switch ",
-        "sub": false,
-        "time_zone": "+02:00",
-        "update_time": 1796016136,
-        "uuid": "20415515a4e57cabb4b8"
-      },
-      "success": true,
-      "t": 1796456651599,
-      "tid": "a92363edf07f11f1a3b7ee3a44764268"
+      "code": 28841002,
+      "msg": "No permissions. Your subscription to cloud development plan has expired.",
+      "success": false,
+      "t": 1796502502259,
+      "tid": "6a502724f0ea11f1a452ee3a44764268"
     },
     "specification": {
-      "result": {
-        "category": "cz",
-        "functions": [
-          {
-            "code": "switch_1",
-            "desc": "{}",
-            "name": "开关1",
-            "type": "Boolean",
-            "values": "{}"
-          },
-          {
-            "code": "countdown_1",
-            "desc": "{\"unit\":\"s\",\"min\":0,\"max\":86400,\"scale\":0,\"step\":1}",
-            "name": "开关1倒计时",
-            "type": "Integer",
-            "values": "{\"unit\":\"s\",\"min\":0,\"max\":86400,\"scale\":0,\"step\":1}"
-          }
-        ],
-        "status": [
-          {
-            "code": "switch_1",
-            "name": "开关1",
-            "type": "Boolean",
-            "values": "{}"
-          },
-          {
-            "code": "countdown_1",
-            "name": "开关1倒计时",
-            "type": "Integer",
-            "values": "{\"unit\":\"s\",\"min\":0,\"max\":86400,\"scale\":0,\"step\":1}"
-          },
-          {
-            "code": "add_ele",
-            "name": "增加电量",
-            "type": "Integer",
-            "values": "{\"unit\":\"\",\"min\":0,\"max\":50000,\"scale\":3,\"step\":100}"
-          },
-          {
-            "code": "cur_current",
-            "name": "当前电流",
-            "type": "Integer",
-            "values": "{\"unit\":\"mA\",\"min\":0,\"max\":30000,\"scale\":0,\"step\":1}"
-          },
-          {
-            "code": "cur_power",
-            "name": "当前功率",
-            "type": "Integer",
-            "values": "{\"unit\":\"W\",\"min\":0,\"max\":50000,\"scale\":1,\"step\":1}"
-          },
-          {
-            "code": "cur_voltage",
-            "name": "当前电压",
-            "type": "Integer",
-            "values": "{\"unit\":\"V\",\"min\":0,\"max\":5000,\"scale\":1,\"step\":1}"
-          }
-        ]
-      },
-      "success": true,
-      "t": 1796456652585,
-      "tid": "a9a490c0f07f11f1a3b7ee3a44764268"
+      "code": 28841002,
+      "msg": "No permissions. Your subscription to cloud development plan has expired.",
+      "success": false,
+      "t": 1796502502835,
+      "tid": "6a946b65f0ea11f18128de696c794267"
     },
     "status": {
-      "result": [
-        {
-          "code": "switch_1",
-          "value": false
-        },
-        {
-          "code": "countdown_1",
-          "value": 0
-        },
-        {
-          "code": "add_ele",
-          "value": 17
-        },
-        {
-          "code": "cur_current",
-          "value": 0
-        },
-        {
-          "code": "cur_power",
-          "value": 0
-        },
-        {
-          "code": "cur_voltage",
-          "value": 2334
-        }
-      ],
-      "success": true,
-      "t": 1796456652101,
-      "tid": "a9570e73f07f11f1bfdcce3b54eff6e3"
+      "code": 28841002,
+      "msg": "No permissions. Your subscription to cloud development plan has expired.",
+      "success": false,
+      "t": 1796502502491,
+      "tid": "6a6d9d71f0ea11f180cfce3b54eff6e3"
     }
   },
-  "synced_at": "2026-12-05T09:44:10.773314+02:00"
+  "synced_at": "2026-12-05T22:28:21.680987+02:00"
 }

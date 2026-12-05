@@ -26,10 +26,10 @@
       "value": 0.0
     },
     "cur_voltage": {
-      "raw": 2337,
+      "raw": 2334,
       "scale": 1,
       "unit": "V",
-      "value": 233.7
+      "value": 233.4
     },
     "switch_1": {
       "raw": false,
@@ -64,8 +64,8 @@
         "uuid": "20415515a4e57cabb4b8"
       },
       "success": true,
-      "t": 1796417367887,
-      "tid": "3231e330f02411f1bf2ace3b54eff6e3"
+      "t": 1796456651599,
+      "tid": "a92363edf07f11f1a3b7ee3a44764268"
     },
     "specification": {
       "result": {
@@ -126,8 +126,8 @@
         ]
       },
       "success": true,
-      "t": 1796417368233,
-      "tid": "327c121df02411f1bf2ace3b54eff6e3"
+      "t": 1796456652585,
+      "tid": "a9a490c0f07f11f1a3b7ee3a44764268"
     },
     "status": {
       "result": [
@@ -153,13 +153,13 @@
         },
         {
           "code": "cur_voltage",
-          "value": 2337
+          "value": 2334
         }
       ],
       "success": true,
-      "t": 1796417368073,
-      "tid": "325fa109f02411f1bffcde696c794267"
+      "t": 1796456652101,
+      "tid": "a9570e73f07f11f1bfdcce3b54eff6e3"
     }
   },
-  "synced_at": "2026-12-04T22:49:27.206398+02:00"
+  "synced_at": "2026-12-05T09:44:10.773314+02:00"
 }

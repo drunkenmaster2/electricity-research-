@@ -19,8 +19,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20260913",
-        "20260919"
+        "20260914",
+        "20260920"
       ],
       "stage": "energy_day"
     },
@@ -28,8 +28,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20260913",
-        "20260919"
+        "20260914",
+        "20260920"
       ],
       "stage": "energy_day"
     },
@@ -37,8 +37,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20260920",
-        "20260926"
+        "20260921",
+        "20260927"
       ],
       "stage": "energy_day"
     },
@@ -46,8 +46,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20260920",
-        "20260926"
+        "20260921",
+        "20260927"
       ],
       "stage": "energy_day"
     },
@@ -55,8 +55,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20260927",
-        "20261003"
+        "20260928",
+        "20261004"
       ],
       "stage": "energy_day"
     },
@@ -64,8 +64,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20260927",
-        "20261003"
+        "20260928",
+        "20261004"
       ],
       "stage": "energy_day"
     },
@@ -73,8 +73,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261004",
-        "20261010"
+        "20261005",
+        "20261011"
       ],
       "stage": "energy_day"
     },
@@ -82,8 +82,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261004",
-        "20261010"
+        "20261005",
+        "20261011"
       ],
       "stage": "energy_day"
     },
@@ -91,8 +91,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261011",
-        "20261017"
+        "20261012",
+        "20261018"
       ],
       "stage": "energy_day"
     },
@@ -100,8 +100,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261011",
-        "20261017"
+        "20261012",
+        "20261018"
       ],
       "stage": "energy_day"
     },
@@ -109,8 +109,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261018",
-        "20261024"
+        "20261019",
+        "20261025"
       ],
       "stage": "energy_day"
     },
@@ -118,8 +118,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261018",
-        "20261024"
+        "20261019",
+        "20261025"
       ],
       "stage": "energy_day"
     },
@@ -127,8 +127,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261025",
-        "20261031"
+        "20261026",
+        "20261101"
       ],
       "stage": "energy_day"
     },
@@ -136,8 +136,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261025",
-        "20261031"
+        "20261026",
+        "20261101"
       ],
       "stage": "energy_day"
     },
@@ -145,8 +145,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261101",
-        "20261107"
+        "20261102",
+        "20261108"
       ],
       "stage": "energy_day"
     },
@@ -154,8 +154,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261101",
-        "20261107"
+        "20261102",
+        "20261108"
       ],
       "stage": "energy_day"
     },
@@ -163,8 +163,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261108",
-        "20261114"
+        "20261109",
+        "20261115"
       ],
       "stage": "energy_day"
     },
@@ -172,8 +172,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261108",
-        "20261114"
+        "20261109",
+        "20261115"
       ],
       "stage": "energy_day"
     },
@@ -181,8 +181,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261115",
-        "20261121"
+        "20261116",
+        "20261122"
       ],
       "stage": "energy_day"
     },
@@ -190,8 +190,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261115",
-        "20261121"
+        "20261116",
+        "20261122"
       ],
       "stage": "energy_day"
     },
@@ -199,8 +199,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261122",
-        "20261128"
+        "20261123",
+        "20261129"
       ],
       "stage": "energy_day"
     },
@@ -208,8 +208,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261122",
-        "20261128"
+        "20261123",
+        "20261129"
       ],
       "stage": "energy_day"
     },
@@ -217,8 +217,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261129",
-        "20261205"
+        "20261130",
+        "20261206"
       ],
       "stage": "energy_day"
     },
@@ -226,8 +226,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261129",
-        "20261205"
+        "20261130",
+        "20261206"
       ],
       "stage": "energy_day"
     },
@@ -235,8 +235,8 @@
       "api": "statistics-trend",
       "error": "No permissions. Your subscription to cloud development plan has expired.",
       "range": [
-        "20261206",
-        "20261211"
+        "20261207",
+        "20261212"
       ],
       "stage": "energy_day"
     },
@@ -244,8 +244,8 @@
       "api": "device-datadate",
       "error": "token invalid",
       "range": [
-        "20261206",
-        "20261211"
+        "20261207",
+        "20261212"
       ],
       "stage": "energy_day"
     },
@@ -262,6 +262,6 @@
   ],
   "monthly_rows_received": 0,
   "success": false,
-  "synced_at": "2026-12-11T17:03:51.704313+02:00",
+  "synced_at": "2026-12-12T11:32:50.601411+02:00",
   "timezone": "Asia/Jerusalem"
 }

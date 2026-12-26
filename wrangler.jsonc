@@ -1,0 +1,7 @@
+// Public site: static files from ./. No build step. .assetsignore lists what stays out of the site.
+{
+  "name": "electricity-research",
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "." },
+  "workers_dev": true
+}

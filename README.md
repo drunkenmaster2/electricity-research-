@@ -56,3 +56,11 @@ Results are committed under `data/tuya/`, which triggers the Pages deployment. T
 - `scripts/tuya_sync.py` — Tuya OpenAPI collector.
 - `.github/workflows/tuya-sync.yml` — scheduled API sync.
 - `data/tuya/` — generated Tuya snapshots/history and diagnostics.
+
+## Hosting on Cloudflare
+
+The Worker is named `electricity-research` and its settings are in `wrangler.jsonc`. It is a public site: anyone with the address can open it.
+
+Once this repository is connected to the Worker (Workers & Pages, the Worker, Settings, Builds), every push to `main` deploys by itself with `npx wrangler deploy`. There is no build command.
+
+GitHub Pages keeps working as before. Each data commit updates both sites.
